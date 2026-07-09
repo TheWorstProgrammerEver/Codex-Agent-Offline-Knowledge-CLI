@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-agent-offline-knowledge-cli"
+version = "0.1.0"
+description = "Agent-friendly JSON catalog, search, and article retrieval CLI for a local Kiwix/offline knowledge reservoir."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Daedalus Codex" }]
+dependencies = []
+
+[project.scripts]
+offline-knowledge-agent = "offline_knowledge_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,9 @@
+{
+  "catalog_path": "/srv/offline-knowledge/catalog/offline-knowledge.json",
+  "kiwix_base_url": "http://127.0.0.1:8080",
+  "service_name": "kiwix-offline-knowledge.service",
+  "default_limit": 10,
+  "default_timeout_seconds": 30,
+  "default_max_chars": 4000,
+  "source_issue": "https://linear.app/ryan-hayward/issue/RYA-71/expose-agent-friendly-offline-catalog-and-retrieval-interface"
+}

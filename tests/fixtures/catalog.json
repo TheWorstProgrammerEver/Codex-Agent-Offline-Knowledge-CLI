@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-09T00:00:00Z",
+  "source_issue": "https://linear.app/ryan-hayward/issue/RYA-71/expose-agent-friendly-offline-catalog-and-retrieval-interface",
+  "counts": {
+    "archives": 2
+  },
+  "service": {
+    "name": "kiwix-offline-knowledge.service",
+    "base_url": "http://127.0.0.1:8080"
+  },
+  "archives": [
+    {
+      "filename": "sample_en_all_maxi_2026-01.zim",
+      "title": "Sample Reference",
+      "category": "reference",
+      "variant": "Test archive with media and full text index.",
+      "size_bytes": 12345,
+      "retrieved_at": "2026-07-08T10:00:00Z",
+      "verified_at": "2026-07-08T10:05:00Z",
+      "source_url": "https://example.invalid/sample.zim",
+      "descriptor_url": "https://example.invalid/sample.zim.meta4",
+      "catalog_page_url": "https://example.invalid/catalog/sample",
+      "checksum": {
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "license": "Example license",
+      "provenance": "Fixture archive for tests.",
+      "refresh_policy": "Fixture refresh policy.",
+      "source_issue": "https://linear.app/ryan-hayward/issue/RYA-71/expose-agent-friendly-offline-catalog-and-retrieval-interface",
+      "manifest_path": "/example/manifests/sample.yaml",
+      "library": {
+        "id": "sample-id",
+        "name": "sample_en_all",
+        "url_path": "/sample",
+        "date": "2026-01-01",
+        "language": "eng",
+        "article_count": 100,
+        "media_count": 5,
+        "tags": "sample;_ftindex:yes;_pictures:yes"
+      }
+    },
+    {
+      "filename": "qa_en_all_2026-01.zim",
+      "title": "QA Reference",
+      "category": "technical-qa",
+      "variant": "Test archive without full text index.",
+      "size_bytes": 67890,
+      "retrieved_at": "2026-07-08T11:00:00Z",
+      "verified_at": "2026-07-08T11:05:00Z",
+      "source_url": "https://example.invalid/qa.zim",
+      "descriptor_url": "https://example.invalid/qa.zim.meta4",
+      "catalog_page_url": "https://example.invalid/catalog/qa",
+      "checksum": {
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "license": "Example QA license",
+      "provenance": "Fixture QA archive for tests.",
+      "refresh_policy": "Fixture refresh policy.",
+      "source_issue": "https://linear.app/ryan-hayward/issue/RYA-71/expose-agent-friendly-offline-catalog-and-retrieval-interface",
+      "manifest_path": "/example/manifests/qa.yaml",
+      "library": {
+        "id": "qa-id",
+        "name": "qa_en_all",
+        "url_path": "/qa",
+        "date": "2026-01-01",
+        "language": "eng",
+        "article_count": 20,
+        "media_count": 0,
+        "tags": "_ftindex:no"
+      }
+    }
+  ]
+}
